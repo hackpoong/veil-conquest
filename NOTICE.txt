@@ -1,0 +1,7 @@
+이 게임이 쓰는 인식 모델과 라이브러리
+
+models/person.onnx  IS-Net anime-seg (SkyTNT), Apache-2.0 표기. Hugging Face BritishWerewolf/IS-Net-Anime
+models/pose.onnx    RTMPose-m (OpenMMLab), Apache-2.0. Hugging Face bukuroo/RTMPose-ONNX
+두 파일 모두 원본 가중치를 채널별 8비트로 줄인 수정본입니다 (scripts/shrink-model.ts).
+
+ONNX Runtime Web (Microsoft), MIT
